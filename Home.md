@@ -10,4 +10,4 @@ Welcome to the akvirtualcamera wiki!
 
 ## Development ##
 
-* [Debugging the plugin](https://github.com/webcamoid/akvcam/wiki/Debugging-the-plugin)
+* [Debugging the plugin](https://github.com/webcamoid/akvirtualcamera/wiki/Debugging-the-plugin)
