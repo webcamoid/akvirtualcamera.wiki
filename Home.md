@@ -12,3 +12,4 @@ Welcome to the akvirtualcamera wiki!
 ## Development ##
 
 * [Debugging the plugin](https://github.com/webcamoid/akvirtualcamera/wiki/Debugging-the-plugin)
+* [Video output example in C](https://github.com/webcamoid/akvirtualcamera/wiki/Video-output-example-in-C)
