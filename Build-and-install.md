@@ -89,7 +89,7 @@ EOF
 
 # If the service was disabled re-enable it.
 
-launchctl enable system/ org.webcamoid.cmio.AkVCam.Assistant
+launchctl enable system/org.webcamoid.cmio.AkVCam.Assistant
 
 # Configure and launch the service.
 
