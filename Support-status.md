@@ -53,14 +53,14 @@ The virtual camera is a DirectShow filter and doesn't works in UWP and Media Fou
         <tr><td>Internet Explorer</td><td>:heart:</td><td></td></tr>
         <tr><td>iSpy</td><td>:green_heart:</td><td></td></tr>
         <tr><td>ManyCam</td><td>:green_heart:</td><td></td></tr>
-        <tr><td>Microsoft Edge</td><td>:heart:</td><td>UWP apps does not supports DirectShow filters</td></tr>
+        <tr><td>Microsoft Edge</td><td>:green_heart:</td><td></td></tr>
         <tr><td>Open Broadcaster Software (OBS)</td><td>:green_heart:</td><td></td></tr>
         <tr><td>Opera HTML5</td><td>:green_heart:</td><td></td></tr>
         <tr><td>Pidgin</td><td>:green_heart:</td><td></td></tr>
         <tr><td>Skype for Desktop</td><td>:green_heart:</td><td></td></tr>
         <tr><td>Skype UWP</td><td>:heart:</td><td>UWP apps does not supports DirectShow filters</td></tr>
         <tr><td>SparkoCam</td><td>:green_heart:</td><td></td></tr>
-        <tr><td>SplitCam</td><td>:green_heart:</td><td></td></tr>
+        <tr><td>SplitCam</td><td>:heart:</td><td>Crash</td></tr>
         <tr><td>VirtualBox</td><td>:heart:</td><td>Can detect the camera, but on guest it show a blue frame with some predefined formats.</td></tr>
         <tr><td>VLC</td><td>:green_heart:</td><td></td></tr>
         <tr><td>WebCam2000</td><td>:heart:</td><td></td></tr>
