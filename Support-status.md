@@ -17,7 +17,7 @@ Since akvirtualcamera is distributed with it's binaries unsigned, it may not wor
         <tr><td>Google Chrome HTML5</td><td>:green_heart:</td><td></td></tr>
         <tr><td>ManyCam</td><td>:green_heart:</td><td></td></tr>
         <tr><td>Opera HTML5</td><td>:green_heart:</td><td></td></tr>
-        <tr><td>Photo Booth</td><td>:green_heart:</td><td></td></tr>
+        <tr><td>Photo Booth</td><td>:green_heart:</td><td>You must either sign virtual camera binaries, or disable the System Integrity Protection (SIP)</td></tr>
         <tr><td>Safari</td><td>:heart:</td><td>Nothing works</td></tr>
     </tbody>
     <tfoot>
