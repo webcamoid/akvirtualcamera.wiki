@@ -1,3 +1,5 @@
+If some application is missing, or it's status is wrong, consider doing your own test and [informing the results in the issues page](https://github.com/webcamoid/akvirtualcamera/issues).
+
 # Mac
 
 Since akvirtualcamera is distributed with it's binaries unsigned, it may not work in some programs, you can try [signing](https://developer.apple.com/developer-id/) akvirtualcamera, [notarizing](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution) it, or applying some [hack](https://github.com/webcamoid/akvirtualcamera/wiki/Hacks) to make it works in those programs.
