@@ -3,6 +3,7 @@
 Since akvirtualcamera is distributed with it's binaries unsigned, it may not work in some programs, you can try [signing](https://developer.apple.com/developer-id/) akvirtualcamera, [notarizing](https://developer.apple.com/documentation/security/notarizing_macos_software_before_distribution) it, or applying some [hack](https://github.com/webcamoid/akvirtualcamera/wiki/Hacks) to make it works in those programs.
 
 :green_heart: Works  
+:yellow_heart: Maybe works  
 :heart: Does not works
 
 <table>
@@ -19,6 +20,8 @@ Since akvirtualcamera is distributed with it's binaries unsigned, it may not wor
         <tr><td>Opera HTML5</td><td>:green_heart:</td><td></td></tr>
         <tr><td>Photo Booth</td><td>:green_heart:</td><td>You must either sign virtual camera binaries, or disable the System Integrity Protection (SIP)</td></tr>
         <tr><td>Safari</td><td>:heart:</td><td>Nothing works</td></tr>
+        <tr><td>Skype</td><td>:yellow_heart:</td><td>Untested, needs account</td></tr>
+        <tr><td>Zoom.us</td><td>:green_heart:</td><td>Test call working fine</td></tr>
     </tbody>
     <tfoot>
         <tr><th>Program</th><th>Works?</th><th>Notes</th></tr>
