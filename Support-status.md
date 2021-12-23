@@ -1,4 +1,4 @@
-If some application is missing, or it's status is wrong, consider doing your own test and [informing the results in the issues page](https://github.com/webcamoid/akvirtualcamera/issues).
+If some application is missing, or it's status is wrong, consider doing your own test and [informing the results in the issues page](https://github.com/webcamoid/akvirtualcamera/issues). Apps needing an account to work, won't be tested, and won't receive any official support.
 
 # Mac
 
