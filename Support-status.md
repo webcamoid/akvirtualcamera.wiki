@@ -73,6 +73,7 @@ The virtual camera is a DirectShow filter and doesn't works in UWP and Media Fou
         <tr><td>WebcamViewer</td><td>:green_heart:</td><td></td></tr>
         <tr><td>webcamXP</td><td>:heart:</td><td></td></tr>
         <tr><td>Yawcam</td><td>:heart:</td><td>Crash</td></tr>
+        <tr><td>Zoom.us</td><td>:green_heart:</td><td>Test call working fine</td></tr>
     </tbody>
     <tfoot>
         <tr><th>Program</th><th>Works?</th><th>Notes</th></tr>
