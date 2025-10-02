@@ -18,6 +18,32 @@ AkVCamManager clients
 
 It will return a list of PIDs and the path of the executable using it.
 
+# Testing the virtual camera
+
+You can test the virtual camera by sending a test pattern to it as follows:
+
+```
+AkVCamManager stream-pattern AkVCamVideoDevice0 640 480
+```
+
+## Windows
+
+For testing the DirectShow virtual camera run:
+
+```
+AkVCamTest
+```
+
+For testing the media Foundation virtual camera run:
+
+```
+AkVCamTestMF
+```
+
+## Mac
+
+A testing program is not yet available for MacOs.
+
 # Examples
 
 ## Streaming
