@@ -115,6 +115,23 @@ You can get the default recommended output format with:
 AkVCamManager default-format --output
 ```
 
+# Enabling direct mode (Pass-through)
+
+The direct mode allow to send the video frames as-is, with minimal or zero processing in between, as fast as possible. In this mode, only the first frame defined will be presented to the client, and you can only send frames in this format, other formats are not allowed and no conversions will be made.  
+This mode is disabled by default, allowing the client program to select the format that better fits their needs, and allowing the sender to send the frames in whatever format they want.  
+For checking if a device is in direct mode, run:
+
+```
+AkVCamManager is-direct-mode AkVCamVideoDevice0
+```
+
+The result will be 0 (disabled) or 1 (enabled).  
+For enabling the direct mode, run:
+
+```
+AkVCamManager set-direct-mode AkVCamVideoDevice0 1
+```
+
 # No signal picture
 
 When a client program try to play the virtual camera but it isn't receiving any frame, it will show a random dot pattern, you can change it to show a custom picture instead with:
@@ -207,4 +224,41 @@ You must add the following lines to the settings file for setting the place hold
 ```
 [General]
 default_frame = /path/to/place_holder_picture.png
+```
+
+# Setting the data mode
+    
+You select the mode used to send the video frames between client.  
+You can list the data modes with:
+
+```
+AkVCamManager data-modes
+```
+
+Two modes are available right now are **shared memory (default)** and **sockets**.  
+You can get the current data mode with:
+
+```
+AkVCamManager data-mode
+```
+
+And you can set the current data mode with for example:
+
+```
+AkVCamManager set-data-mode mmap
+```
+
+## Setting the page size
+
+When the data mode is set as shared memory and you want to send high resolution frames you may define the page size. By default, the page size is big enough to support resolutions up to RGB32 1920*1280.
+For getting the actual page size run:
+    
+```
+AkVCamManager page-size
+```
+
+If you need to send higher resolution frames,you can increase the page size with for example:
+
+```
+AkVCamManager set-page-size 128000000
 ```
