@@ -117,7 +117,7 @@ AkVCamManager default-format --output
 
 # Enabling direct mode (Pass-through)
 
-The direct mode allow to send the video frames as-is, with minimal or zero processing in between, as fast as possible. In this mode, only the first frame defined will be presented to the client, and you can only send frames in this format, other formats are not allowed and no conversions will be made.  
+The direct mode allow to send the video frames as-is, with minimal or zero processing in between, as fast as possible. In this mode, only the first format defined will be presented to the client, and you can only send frames in this format, other formats are not allowed and no conversions will be made.  
 This mode is disabled by default, allowing the client program to select the format that better fits their needs, and allowing the sender to send the frames in whatever format they want.  
 For checking if a device is in direct mode, run:
 
